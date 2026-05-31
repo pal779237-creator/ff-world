@@ -1,0 +1,6 @@
+{
+  "name": "FireBattle Arena",
+  "description": "A premium gaming tournament hosting platform for Free Fire players, featuring matches, leaderboards, a secure wallet, and admin controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
